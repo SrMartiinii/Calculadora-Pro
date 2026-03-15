@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título de la pestaña del navegador -->
+  <title>Calculadora Pro | Proyecto Personal</title>
+
+  <!-- Enlace al archivo de estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Panel izquierdo con la presentación del proyecto -->
+    <section class="panel info-panel">
+      <div>
+        <h1>Calculadora web responsive con historial</h1>
+        <p class="subtitle">
+          Aplicación desarrollada con HTML, CSS y JavaScript.
+          Incluye operaciones básicas, historial de operaciones,
+          soporte para teclado y una interfaz moderna pensada
+          para presentar el proyecto de forma profesional.
+        </p>
+      </div>
+
+      <!-- Tarjetas con puntos destacados -->
+      <div class="features">
+        <article class="feature">
+          <h3>Interfaz cuidada</h3>
+          <p>Diseño limpio y moderno con una presentación visual más profesional.</p>
+        </article>
+
+        <article class="feature">
+          <h3>Lógica funcional</h3>
+          <p>Operaciones básicas, porcentaje, cambio de signo y control de errores.</p>
+        </article>
+
+        <article class="feature">
+          <h3>Historial integrado</h3>
+          <p>Muestra las últimas operaciones realizadas para mejorar la experiencia.</p>
+        </article>
+
+        <article class="feature">
+          <h3>Soporte de teclado</h3>
+          <p>Se puede usar tanto con ratón como con teclado físico.</p>
+        </article>
+      </div>
+
+      <!-- Pie del panel -->
+      <div class="author-box">
+        <span><strong>Proyecto:</strong> Calculadora Pro</span>
+        <span><strong>Tecnologías:</strong> HTML, CSS, JavaScript</span>
+      </div>
+    </section>
+
+    <!-- Panel derecho con la calculadora -->
+    <section class="panel calculator-panel">
+      <div class="calculator">
+        <!-- Pantalla superior -->
+        <div class="display-wrap">
+          <div class="history-line" id="miniHistory"></div>
+          <input id="display" class="display" type="text" value="0" readonly />
+          <div class="keyboard-hint">Atajos: 0-9 · + - * / · Enter · Backspace · Esc · %</div>
+        </div>
+
+        <!-- Botones -->
+        <div class="buttons">
+          <button class="btn-danger" data-action="clear">AC</button>
+          <button class="btn-action" data-action="delete">⌫</button>
+          <button class="btn-action" data-action="percent">%</button>
+          <button class="btn-operator" data-value="/">÷</button>
+
+          <button class="btn-number" data-value="7">7</button>
+          <button class="btn-number" data-value="8">8</button>
+          <button class="btn-number" data-value="9">9</button>
+          <button class="btn-operator" data-value="*">×</button>
+
+          <button class="btn-number" data-value="4">4</button>
+          <button class="btn-number" data-value="5">5</button>
+          <button class="btn-number" data-value="6">6</button>
+          <button class="btn-operator" data-value="-">−</button>
+
+          <button class="btn-number" data-value="1">1</button>
+          <button class="btn-number" data-value="2">2</button>
+          <button class="btn-number" data-value="3">3</button>
+          <button class="btn-operator" data-value="+">+</button>
+
+          <button class="btn-action" data-action="sign">±</button>
+          <button class="btn-number btn-zero" data-value="0">0</button>
+          <button class="btn-number" data-value=".">.</button>
+          <button class="btn-equals" data-action="equals">=</button>
+        </div>
+
+        <!-- Historial -->
+        <div class="history-card">
+          <h2>Historial de operaciones</h2>
+          <ul id="historyList" class="history-list"></ul>
+          <p id="emptyHistory" class="empty-history">Aún no hay operaciones realizadas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enlace al archivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
