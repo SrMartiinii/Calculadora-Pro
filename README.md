@@ -31,3 +31,12 @@ calculadora-pro/
 ├── script.js
 ├── README.md
 └── assets/
+```
+
+## Cómo probarlo
+
+No requiere instalación ni build: es HTML/CSS/JS puro. Basta con clonar el repo y abrir index.html en el navegador.
+
+## Contexto del autor
+
+Proyecto de práctica para trabajar lógica en JavaScript y manipulación del DOM sin frameworks. No incluye tests automatizados; el foco estaba en la lógica de la calculadora y en cuidar la estructura del código.
